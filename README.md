@@ -8,7 +8,7 @@ Predict the asking price (Tk) of a used car from brand, model, transmission, fue
 
 ## Dataset
 `Car_Info.csv`: 5,997 listings, 10 columns, collected from https://bikroy.com.
-If the file is not in this repository, obtain it from the team and place it where the notebook reads it.
+
 
 ## Setup
 Python 3.13 was used.
