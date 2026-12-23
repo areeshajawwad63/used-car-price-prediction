@@ -1,7 +1,7 @@
 # Used Car Price Prediction Using Machine Learning
 
-Machine Learning (DS650) course project.
-Team: Areesha Jawwad (2604871), Zeenat Malik (2604868), Ayesha Azam (2604845)
+Tools and Techniques for Data Science-3347 course project.
+Team: Areesha Jawwad (2604871), Ayesha Azam (2604845)
 
 ## Problem
 Predict the asking price (Tk) of a used car from brand, model, transmission, fuel type, car age, kilometers run and engine size.
